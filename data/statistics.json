@@ -1,0 +1,432 @@
+{
+  "window_protocol": "10 disjoint chronological unique-timestamp quantiles",
+  "datasets": [
+    {
+      "dataset": "contact-primary-school",
+      "display_name": "Primary School",
+      "nodes": 242,
+      "events": 106879,
+      "incidences": 223998,
+      "classes": 11,
+      "class_distribution": {
+        "5B": 24,
+        "5A": 22,
+        "4A": 21,
+        "Teachers": 10,
+        "3B": 22,
+        "4B": 23,
+        "2A": 23,
+        "1B": 25,
+        "2B": 26,
+        "1A": 23,
+        "3A": 23
+      },
+      "unique_timestamps": 3100,
+      "time_min": 31220,
+      "time_max": 148120,
+      "event_size_min": 2,
+      "event_size_mean": 2.0958092796526913,
+      "event_size_median": 2.0,
+      "event_size_max": 5,
+      "overall_H_edge": 0.7372998125606215,
+      "overall_H_node": 0.7442850517658822,
+      "window_mean_H_edge": 0.7439431262517002,
+      "window_mean_H_node": 0.7458143406301722,
+      "A_edge": 0.22987718056114728,
+      "A_node": 0.21507202883399523,
+      "event_time_split_counts": {
+        "train": 75234,
+        "validation": 12391,
+        "test": 19254
+      },
+      "node_pool_counts": {
+        "train": 93,
+        "validation": 44,
+        "test": 105
+      },
+      "windows": [
+        {
+          "dataset": "contact-primary-school",
+          "window": 0,
+          "start_time": 31220,
+          "end_time": 37400,
+          "event_count": 9620,
+          "active_nodes": 229,
+          "H_edge": 0.8406444906444906,
+          "H_node": 0.8520903927135101
+        },
+        {
+          "dataset": "contact-primary-school",
+          "window": 1,
+          "start_time": 37420,
+          "end_time": 43600,
+          "event_count": 12807,
+          "active_nodes": 233,
+          "H_edge": 0.7952760209260561,
+          "H_node": 0.7860058778873337
+        },
+        {
+          "dataset": "contact-primary-school",
+          "window": 2,
+          "start_time": 43620,
+          "end_time": 49800,
+          "event_count": 11137,
+          "active_nodes": 122,
+          "H_edge": 0.37683397683397685,
+          "H_node": 0.3927860459702031
+        },
+        {
+          "dataset": "contact-primary-school",
+          "window": 3,
+          "start_time": 49820,
+          "end_time": 56000,
+          "event_count": 8090,
+          "active_nodes": 221,
+          "H_edge": 0.8216110424392253,
+          "H_node": 0.8062355381240867
+        },
+        {
+          "dataset": "contact-primary-school",
+          "window": 4,
+          "start_time": 56020,
+          "end_time": 62200,
+          "event_count": 10182,
+          "active_nodes": 234,
+          "H_edge": 0.8818339553460354,
+          "H_node": 0.8745680636149775
+        },
+        {
+          "dataset": "contact-primary-school",
+          "window": 5,
+          "start_time": 62220,
+          "end_time": 123320,
+          "event_count": 10681,
+          "active_nodes": 236,
+          "H_edge": 0.8256873576132073,
+          "H_node": 0.8509220105581922
+        },
+        {
+          "dataset": "contact-primary-school",
+          "window": 6,
+          "start_time": 123340,
+          "end_time": 129520,
+          "event_count": 12717,
+          "active_nodes": 236,
+          "H_edge": 0.8995308117742654,
+          "H_node": 0.8908156301847655
+        },
+        {
+          "dataset": "contact-primary-school",
+          "window": 7,
+          "start_time": 129540,
+          "end_time": 135720,
+          "event_count": 12391,
+          "active_nodes": 132,
+          "H_edge": 0.3954725203776935,
+          "H_node": 0.40788282213171434
+        },
+        {
+          "dataset": "contact-primary-school",
+          "window": 8,
+          "start_time": 135740,
+          "end_time": 141920,
+          "event_count": 8624,
+          "active_nodes": 213,
+          "H_edge": 0.7410327767470625,
+          "H_node": 0.7408647886037594
+        },
+        {
+          "dataset": "contact-primary-school",
+          "window": 9,
+          "start_time": 141940,
+          "end_time": 148120,
+          "event_count": 10630,
+          "active_nodes": 188,
+          "H_edge": 0.8615083098149889,
+          "H_node": 0.8559722365131803
+        }
+      ]
+    },
+    {
+      "dataset": "contact-high-school",
+      "display_name": "High School",
+      "nodes": 327,
+      "events": 172035,
+      "incidences": 352718,
+      "classes": 9,
+      "class_distribution": {
+        "2BIO1": 36,
+        "2BIO2": 34,
+        "2BIO3": 40,
+        "MP*1": 29,
+        "MP*2": 38,
+        "PSI*": 34,
+        "PC": 44,
+        "PC*": 39,
+        "MP": 33
+      },
+      "unique_timestamps": 7375,
+      "time_min": 1385982020,
+      "time_max": 1386345580,
+      "event_size_min": 2,
+      "event_size_mean": 2.0502688406428926,
+      "event_size_median": 2.0,
+      "event_size_max": 5,
+      "overall_H_edge": 0.9438496042471979,
+      "overall_H_node": 0.9196590940087764,
+      "window_mean_H_edge": 0.942314751114092,
+      "window_mean_H_node": 0.9196597589528646,
+      "A_edge": 0.03789979927441531,
+      "A_node": 0.03291451491608006,
+      "event_time_split_counts": {
+        "train": 129898,
+        "validation": 12615,
+        "test": 29522
+      },
+      "node_pool_counts": {
+        "train": 127,
+        "validation": 60,
+        "test": 140
+      },
+      "windows": [
+        {
+          "dataset": "contact-high-school",
+          "window": 0,
+          "start_time": 1385982020,
+          "end_time": 1385996760,
+          "event_count": 20583,
+          "active_nodes": 307,
+          "H_edge": 0.9202821098317381,
+          "H_node": 0.9076808402133635
+        },
+        {
+          "dataset": "contact-high-school",
+          "window": 1,
+          "start_time": 1385996780,
+          "end_time": 1386065540,
+          "event_count": 23944,
+          "active_nodes": 315,
+          "H_edge": 0.9662810446597616,
+          "H_node": 0.9352310726686064
+        },
+        {
+          "dataset": "contact-high-school",
+          "window": 2,
+          "start_time": 1386065560,
+          "end_time": 1386080300,
+          "event_count": 17271,
+          "active_nodes": 303,
+          "H_edge": 0.9128712871287128,
+          "H_node": 0.9049089662073992
+        },
+        {
+          "dataset": "contact-high-school",
+          "window": 3,
+          "start_time": 1386080320,
+          "end_time": 1386149080,
+          "event_count": 21549,
+          "active_nodes": 315,
+          "H_edge": 0.9692870512166072,
+          "H_node": 0.9385144465234856
+        },
+        {
+          "dataset": "contact-high-school",
+          "window": 4,
+          "start_time": 1386149100,
+          "end_time": 1386163840,
+          "event_count": 16354,
+          "active_nodes": 295,
+          "H_edge": 0.9236272471566589,
+          "H_node": 0.9140845814067866
+        },
+        {
+          "dataset": "contact-high-school",
+          "window": 5,
+          "start_time": 1386163860,
+          "end_time": 1386232600,
+          "event_count": 13190,
+          "active_nodes": 283,
+          "H_edge": 0.9738311852413444,
+          "H_node": 0.9622744738338572
+        },
+        {
+          "dataset": "contact-high-school",
+          "window": 6,
+          "start_time": 1386232620,
+          "end_time": 1386247340,
+          "event_count": 17029,
+          "active_nodes": 288,
+          "H_edge": 0.934611545011451,
+          "H_node": 0.8881347809603248
+        },
+        {
+          "dataset": "contact-high-school",
+          "window": 7,
+          "start_time": 1386247360,
+          "end_time": 1386316100,
+          "event_count": 12641,
+          "active_nodes": 287,
+          "H_edge": 0.9319674076418005,
+          "H_node": 0.9205591654816896
+        },
+        {
+          "dataset": "contact-high-school",
+          "window": 8,
+          "start_time": 1386316120,
+          "end_time": 1386330840,
+          "event_count": 20769,
+          "active_nodes": 292,
+          "H_edge": 0.9566340860577462,
+          "H_node": 0.9067331492137681
+        },
+        {
+          "dataset": "contact-high-school",
+          "window": 9,
+          "start_time": 1386330860,
+          "end_time": 1386345580,
+          "event_count": 8705,
+          "active_nodes": 265,
+          "H_edge": 0.9337545471950985,
+          "H_node": 0.918476113019364
+        }
+      ]
+    },
+    {
+      "dataset": "congress-bills",
+      "display_name": "Congress",
+      "nodes": 1718,
+      "events": 105929,
+      "incidences": 799340,
+      "classes": 2,
+      "class_distribution": {
+        "democrat": 908,
+        "republican": 810
+      },
+      "unique_timestamps": 5646,
+      "time_min": 719646,
+      "time_max": 731923,
+      "event_size_min": 2,
+      "event_size_mean": 7.545997790973199,
+      "event_size_median": 5.0,
+      "event_size_max": 25,
+      "overall_H_edge": 0.6187200820866288,
+      "overall_H_node": 0.6522972777688864,
+      "window_mean_H_edge": 0.6159833532239822,
+      "window_mean_H_node": 0.6508603762716885,
+      "A_edge": 0.014669916108460924,
+      "A_node": 0.011728386985135108,
+      "event_time_split_counts": {
+        "train": 71245,
+        "validation": 9468,
+        "test": 25216
+      },
+      "node_pool_counts": {
+        "train": 687,
+        "validation": 343,
+        "test": 688
+      },
+      "windows": [
+        {
+          "dataset": "congress-bills",
+          "window": 0,
+          "start_time": 719646,
+          "end_time": 721177,
+          "event_count": 12532,
+          "active_nodes": 647,
+          "H_edge": 0.6232647998699132,
+          "H_node": 0.6368356780238008
+        },
+        {
+          "dataset": "congress-bills",
+          "window": 1,
+          "start_time": 721178,
+          "end_time": 722198,
+          "event_count": 12533,
+          "active_nodes": 629,
+          "H_edge": 0.6287601006738428,
+          "H_node": 0.6325235607419178
+        },
+        {
+          "dataset": "congress-bills",
+          "window": 2,
+          "start_time": 722199,
+          "end_time": 723230,
+          "event_count": 7349,
+          "active_nodes": 727,
+          "H_edge": 0.5890349536400916,
+          "H_node": 0.6219754188813811
+        },
+        {
+          "dataset": "congress-bills",
+          "window": 3,
+          "start_time": 723231,
+          "end_time": 724356,
+          "event_count": 8291,
+          "active_nodes": 631,
+          "H_edge": 0.5967960466961201,
+          "H_node": 0.6307433842695545
+        },
+        {
+          "dataset": "congress-bills",
+          "window": 4,
+          "start_time": 724357,
+          "end_time": 725499,
+          "event_count": 9433,
+          "active_nodes": 662,
+          "H_edge": 0.5968424513409738,
+          "H_node": 0.63892531049607
+        },
+        {
+          "dataset": "congress-bills",
+          "window": 5,
+          "start_time": 725502,
+          "end_time": 726636,
+          "event_count": 9360,
+          "active_nodes": 588,
+          "H_edge": 0.5859653577448661,
+          "H_node": 0.6367204498215061
+        },
+        {
+          "dataset": "congress-bills",
+          "window": 6,
+          "start_time": 726637,
+          "end_time": 727997,
+          "event_count": 11777,
+          "active_nodes": 716,
+          "H_edge": 0.6387700103009253,
+          "H_node": 0.6778174472697044
+        },
+        {
+          "dataset": "congress-bills",
+          "window": 7,
+          "start_time": 727998,
+          "end_time": 729272,
+          "event_count": 9463,
+          "active_nodes": 722,
+          "H_edge": 0.6375016298517683,
+          "H_node": 0.6889988056190691
+        },
+        {
+          "dataset": "congress-bills",
+          "window": 8,
+          "start_time": 729275,
+          "end_time": 730622,
+          "event_count": 12266,
+          "active_nodes": 647,
+          "H_edge": 0.6381503282697835,
+          "H_node": 0.6743270176117923
+        },
+        {
+          "dataset": "congress-bills",
+          "window": 9,
+          "start_time": 730626,
+          "end_time": 731923,
+          "event_count": 12925,
+          "active_nodes": 611,
+          "H_edge": 0.6247478538515371,
+          "H_node": 0.6697366899820888
+        }
+      ]
+    }
+  ]
+}

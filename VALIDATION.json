@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "python_syntax": "passed",
+  "unit_tests": "7/7 passed",
+  "default_training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "real_stream_smoke_tests": {
+    "contact-primary-school": [
+      "dual",
+      "lp",
+      "hp",
+      "dual_without_gate",
+      "three_seed_validation_grid_and_final_test"
+    ],
+    "contact-high-school": [
+      "dual_cuda"
+    ],
+    "congress-bills": [
+      "dual_cpu"
+    ]
+  },
+  "grid_configurations_per_dataset": 6480,
+  "released_datasets": [
+    "congress-bills",
+    "contact-high-school",
+    "contact-primary-school"
+  ],
+  "note": "Batch-capped smoke tests validate execution only and are not formal performance results."
+}

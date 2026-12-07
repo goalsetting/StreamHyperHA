@@ -1,0 +1,5 @@
+# Install a CPU or CUDA build of PyTorch first: https://pytorch.org/get-started/locally/
+torch>=2.2
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4

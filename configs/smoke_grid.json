@@ -1,0 +1,10 @@
+{
+  "history_k": [3, 5],
+  "half_life_scale": [0.5, 1.0],
+  "max_local_edges": [256],
+  "hidden_dim": [32],
+  "dropout": [0.2],
+  "learning_rate": [0.001],
+  "weight_decay": [0.0005],
+  "tbptt": [8]
+}
