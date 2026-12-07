@@ -2,7 +2,7 @@
 
 **English | [中文](README.md)**
 
-This repository provides the StreamHyperHA implementation for **When Consensus Is Not Enough: Information Retention across Homophily Regimes in Streaming Hypergraphs**. It includes a unified LP/HP/Dual entry point, causal event gating, validation-based grid search, and three processed real timestamped hypergraph streams: Primary School, High School, and Congress.
+This repository provides the StreamHyperHA implementation for **When Consensus Is Not Enough: Information Retention across Homophily Regimes in Streaming Hypergraphs**. It includes a unified LP/HP/Dual entry point, causal event gating, validation-based grid search, and real timestamped hypergraph streams.
 
 ## 1. Implementation overview
 
