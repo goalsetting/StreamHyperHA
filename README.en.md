@@ -10,7 +10,7 @@ This repository provides the StreamHyperHA implementation for **When Consensus I
 - **Sparse band responses:** normalized low-pass and complementary high-pass responses are computed on the current event and its strict-past local hypergraph. There is no clique expansion or global dense incidence matrix.
 - **Three variants:** `lp` enables only the low-frequency branch, `hp` only the high-frequency branch, and `dual` enables both. The default is `dual`.
 - **Event gates:** enabled by default. Gates use local high-frequency energy, agreement between node signals and low-pass responses, and causal pre-event state. Zero initialization of the last gate layer gives initial gates of 0.5; Dual therefore starts exactly as the ungated signed-band model.
-- **Reproducible training:** seeds 42, 43, and 44 by default, selection by mean validation performance, and mean/std reporting. If CUDA memory is exhausted, the current configuration is safely restarted from scratch on CPU.
+- **Reproducible training:** multi seeds by default, selection by mean validation performance, and mean/std reporting. If CUDA memory is exhausted, the current configuration is safely restarted from scratch on CPU.
 
 ## 2. Installation and quick start
 
