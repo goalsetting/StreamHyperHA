@@ -2,7 +2,7 @@
 
 **[English](README.en.md) | 中文**
 
-本仓库是论文 **When Consensus Is Not Enough: Information Retention across Homophily Regimes in Streaming Hypergraphs** 的 StreamHyperHA 实现，提供统一的 LP、HP 和 Dual 训练入口、因果事件门控、验证集网格搜索，以及 Primary School、High School 和 Congress 三个处理后的真实时间戳超图流。
+本仓库是论文 **When Consensus Is Not Enough: Information Retention across Homophily Regimes in Streaming Hypergraphs** 的 StreamHyperHA 实现，提供统一的 LP、HP 和 Dual 训练入口、因果事件门控、验证集网格搜索，以及真实时间戳超图流。
 
 ## 1. 实现概述
 
